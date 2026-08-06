@@ -1,0 +1,384 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+}
+header {
+    display: flex;
+    background-color: #ffffff;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 100%;
+    font-weight: 600;
+    width: 60px;
+    height: 17px;
+}
+
+h2 {
+    color: #054C73;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+}
+
+.hero {
+    height: 400px;
+    background-image: url(Images/wall.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.hero-content {
+    background: #DFE9F4;
+    width: 350px;
+    margin-bottom: 50px;
+    margin-right: 150px;
+    padding: 30px;
+    line-height: 1.2;
+    border-radius: 10px;
+}
+
+.hero-content h1 {
+    color: #054C73;
+}
+
+.hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.hero-content span {
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.hero-content button {
+    height: 30px;
+    width: 130px;
+    border-radius: 15px;
+    color: #ffffff;
+    background-color: #054C73;
+    border: none;
+    margin-top: 15px;
+}
+
+.delivery {
+    background: #F2F5FF;
+    height: 80px;
+}
+
+.free {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 60px;
+}
+
+.feature h3 {
+    color: #333333;
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.feature p {
+    color: #333333;
+    font-size: 15px;
+    font-family: "Montserrat", sans-serif;
+    text-align: left;
+}
+
+.feature svg {
+    color: #111;
+    font-size: 45px;
+}
+
+.space h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif; 
+    line-height: 100%;
+}
+
+.space p {
+    color: #666666;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+    line-height: 100%;
+}
+
+.shop img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.shop {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 15px 60px;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.shop .left-image {
+    border-top-left-radius: 70px;
+}
+
+.shop .right-image {
+    border-bottom-right-radius: 70px;
+}
+
+.shop .middle-image {
+    transform: translateY(-15px);
+}
+
+.beauty {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color:#F2F5FF;
+}
+
+.beauty h3 {
+    align-items: center;
+    font-size: 30px;
+    text-align: left;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.beauty img {
+    width: 350px;
+    height: 400px;
+    object-fit: cover;
+    border-top-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+}
+
+.beauty p {
+    font-size: 15px;
+    color: #666666;
+    text-align: left;
+    align-items: center;
+    line-height: 2;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+.beauty button {
+    height: 40px;
+    width: 140px;
+    border-radius: 20px;
+    color: #ffffff;
+    background-color: #054C73;
+    border: none;
+    margin-top: 30px;
+}
+
+.browse h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.browse p {
+    font-size: 15px;
+    color: #666666;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+.browse img {
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+}
+
+.range {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 15px 60px;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.ranger {
+    text-align: center;
+}
+
+.work h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.work p {
+    color: #666666;
+    font-size: 15px;
+    text-align: center;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+}
+
+.room img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.room span {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.style {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 15px 60px;
+    text-align: center;
+}
+
+.image-box {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.number {
+    background: #333333;
+    color: white;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -30px auto 20px;
+    position: absolute;
+    bottom: -30px;
+    left: 45%;
+    margin-bottom: 18px;
+}
+
+.mail {
+    text-align: center;
+    margin-top: 70px;
+    background-color: #F2F5FF;
+    padding: 15px 60px;
+}
+
+.mail p {
+    font-size: 16px;
+    color: #666666;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+}
+
+.mail h3 {
+    margin-top: 20px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+}
+
+.mail input {
+    padding: 12px;
+    width: 280px;
+    border: 1px solid #011C42;
+    border-radius: 1px;
+}
+
+.mail button {
+    padding: 12px;
+    width: 120px;
+    background: #054C73;
+    color: #ffffff;
+    border: none;
+    border: 1px solid #333333;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.follow h4 {
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 25px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.follow p {
+    font-size: 14px;
+    color: #ffffff;
+    line-height: 1.5;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+.follow img {
+    height: 170px;
+    width: 130px;
+    object-fit: cover;
+    justify-content: left;
+    border-radius: 2px;
+}
+
+.follow {
+    display: flex;
+    background-color: #03344F;
+    justify-content: space-between;
+    padding: 15px 60px;
+}
+
+.instagram-images {
+    display: flex;
+    margin-top: 25px;
+    gap: 8px;
+}
+
+.right {
+    margin-top: 7px;
+    margin-bottom: 25px;
+}
